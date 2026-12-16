@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-09",
-  "updatedAt": "2026-12-09T17:33:54.870Z",
-  "exportedAt": "2026-12-09T17:41:16.647Z",
+  "dataAsOf": "2026-12-16",
+  "updatedAt": "2026-12-16T15:01:00.016Z",
+  "exportedAt": "2026-12-16T15:06:30.224Z",
   "districtCode": "NY-17",
   "data": {
     "DISTRICT": {
@@ -149,7 +149,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "high"
       },
       "src-nyack-news": {
@@ -1572,17 +1572,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-09-ny17-auto",
-      "startedAt": "2026-12-09T17:33:49.425Z",
-      "completedAt": "2026-12-09T17:33:54.870Z",
+      "id": "run-2026-12-16-ny17-auto",
+      "startedAt": "2026-12-16T15:00:54.704Z",
+      "completedAt": "2026-12-16T15:01:00.016Z",
       "triggerType": "scheduled",
       "sourcesChecked": 24,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-09 for NY-17. Sources checked: 24. LLM verifications: 25. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-16 for NY-17. Sources checked: 24. LLM verifications: 25. 1 lastVerified bump on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-16T17:33:54.870Z",
+    "NEXT_REFRESH_AT": "2026-12-23T15:01:00.016Z",
     "WEEKLY_REPORT": {
       "id": "wr-ny17-2026-w24",
       "periodStart": "2026-06-08",
