@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-23",
-  "updatedAt": "2026-12-23T11:06:24.452Z",
-  "exportedAt": "2026-12-23T11:12:35.865Z",
+  "dataAsOf": "2026-12-30",
+  "updatedAt": "2026-12-30T11:28:50.149Z",
+  "exportedAt": "2026-12-30T11:34:39.726Z",
   "districtCode": "NY-17",
   "data": {
     "DISTRICT": {
@@ -101,7 +101,7 @@
         "sourceType": "official-county",
         "hierarchyLevel": 2,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-23",
+        "lastVerified": "2026-12-30",
         "confidence": "high"
       },
       "src-westchester-boe": {
@@ -149,7 +149,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-23",
+        "lastVerified": "2026-12-30",
         "confidence": "high"
       },
       "src-nyack-news": {
@@ -1572,17 +1572,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-23-ny17-auto",
-      "startedAt": "2026-12-23T11:06:20.718Z",
-      "completedAt": "2026-12-23T11:06:24.452Z",
+      "id": "run-2026-12-30-ny17-auto",
+      "startedAt": "2026-12-30T11:28:48.797Z",
+      "completedAt": "2026-12-30T11:28:50.149Z",
       "triggerType": "scheduled",
       "sourcesChecked": 22,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-23 for NY-17. Sources checked: 22. LLM verifications: 22. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-30 for NY-17. Sources checked: 22. LLM verifications: 22. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-30T11:06:24.452Z",
+    "NEXT_REFRESH_AT": "2027-01-06T11:28:50.149Z",
     "WEEKLY_REPORT": {
       "id": "wr-ny17-2026-w24",
       "periodStart": "2026-06-08",
